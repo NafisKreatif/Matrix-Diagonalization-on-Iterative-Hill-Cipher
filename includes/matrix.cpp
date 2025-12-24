@@ -92,6 +92,11 @@ int Matrix2x2::det()
     return a * d - b * c;
 }
 
+int Matrix2x2::trace()
+{
+    return a + d;
+}
+
 Matrix2x2 Matrix2x2::adjoint()
 {
     return Matrix2x2(d, -b, -c, a);

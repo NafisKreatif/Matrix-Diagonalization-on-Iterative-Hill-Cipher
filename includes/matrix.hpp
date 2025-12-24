@@ -24,6 +24,7 @@ public:
     Matrix2x2 mod(int mod);
 
     int det();
+    int trace();
     Matrix2x2 adjoint();
 
     void print();
