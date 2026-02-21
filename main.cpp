@@ -33,6 +33,8 @@ int main()
     cout << "K: " << endl;
     K.print();
 
+    // K = Matrix2x2(19,8,10,21);
+    cout << mod_inverse(2, 13) << endl;
     diagonalize_K(K, P, D, P_inverse);
 
     cout << "P Diagonalisasi: " << endl;
@@ -41,6 +43,12 @@ int main()
     D.print();
     cout << "P_inverse Diagonalisasi: " << endl;
     P_inverse.print();
+
+    cout << "K Test" << endl;
+    P.multiply(P_inverse).mod(26).print();
+    P.multiply(D).multiply(P_inverse).mod(26).print();
+
+    // cout << hill_cipher_string("AKU SEORANG KAPITEN", K, 3);
 
     return 0;
 }
